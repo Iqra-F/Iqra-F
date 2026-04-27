@@ -1,6 +1,6 @@
 # Hi, I'm Iqra 👋
 
-Full-Stack Engineer working primarily with JavaScript / TypeScript and Python, building scalable web applications using Node.js, Next.js, and modern cloud tools.
+Full-Stack Engineer working primarily with JavaScript / TypeScript and Python, building scalable web applications using React.js, Node.js, Next.js, and modern cloud tools.
 
 I focus on designing complete systems, from backend architecture and APIs to production-ready frontends and deployments.
 
