@@ -35,4 +35,4 @@ I combine this with strong engineering fundamentals to ensure the output is scal
 
 ## Let’s connect
 - LinkedIn: https://www.linkedin.com/in/iqra-fatima-290903286/
-- Portfolio: https://iqra-portfolio.pages.dev/
+- Portfolio: iqrabuilds.com
